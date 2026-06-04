@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Career Compass — Take a scientifically designed career assessment and discover the profession that perfectly matches your strengths, personality, and ambitions." />
+  <meta name="keywords" content="career quiz, career match, career assessment, career guide, find your career, career path, personality test" />
+  <meta name="author" content="Career Compass" />
+  <meta property="og:title" content="Career Compass — Find the Career You Were Built For" />
+  <meta property="og:description" content="Take a scientifically designed career assessment and discover the profession that matches your strengths, personality, and goals." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Career Compass — Find the Career You Were Built For" />
+  <meta name="twitter:description" content="Take a scientifically designed career assessment and discover the profession that matches your strengths." />
+  <title>Career Compass — Find the Career You Were Built For</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Career Compass Home">
+        <div class="nav-logo-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="14" cy="14" r="3" fill="currentColor"/>
+            <line x1="14" y1="2" x2="14" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="14" y1="20" x2="14" y2="26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="2" y1="14" x2="8" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="20" y1="14" x2="26" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="14" y1="11" x2="18" y2="7" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <span class="nav-brand">Career Compass</span>
+      </a>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#careers" class="nav-link">Careers</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+
+      <a href="#quiz-section" class="btn btn-nav" id="nav-cta">Start Quiz</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════ -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-headline">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-badge" aria-label="Trusted platform">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Trusted by 50,000+ students &amp; professionals
+        </div>
+
+        <h1 id="hero-headline" class="hero-headline">
+          Find the Career<br />
+          <span class="headline-accent">You Were Built For</span>
+        </h1>
+
+        <p class="hero-subheadline">
+          Take a scientifically designed career assessment and discover the profession that perfectly matches your strengths, personality, and ambitions — in under 10 minutes.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#quiz-section" class="btn btn-primary btn-large" id="hero-cta-primary">
+            <span>Take the Free Quiz</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#how-it-works" class="btn btn-secondary btn-large">
+            See How It Works
+          </a>
+        </div>
+
+        <div class="hero-stats" aria-label="Platform statistics">
+          <div class="stat-item">
+            <span class="stat-number">25+</span>
+            <span class="stat-label">Career Paths</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-number">98%</span>
+            <span class="stat-label">Match Accuracy</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-number">50K+</span>
+            <span class="stat-label">Careers Discovered</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-number">Free</span>
+            <span class="stat-label">Always</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FEATURES SECTION
+    ═══════════════════════════════════════ -->
+    <section id="features" class="features-section" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What You Get</span>
+          <h2 id="features-heading" class="section-title">Everything You Need to Choose Confidently</h2>
+          <p class="section-subtitle">Career Compass gives you data-backed insights across every dimension of your professional future.</p>
+        </div>
+
+        <div class="features-grid" role="list">
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3 class="feature-title">Career Matching</h3>
+            <p class="feature-desc">Our algorithm maps your unique profile to 25 curated careers and returns a precise match percentage for each.</p>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <h3 class="feature-title">Personality Analysis</h3>
+            <p class="feature-desc">Understand your work style, decision-making patterns, and personality type through structured behavioral questions.</p>
+          </article>
+
+          <article class="feature-card feature-card--accent" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <h3 class="feature-title">Career Guides</h3>
+            <p class="feature-desc">Download a comprehensive PDF guide for your matched career — built by industry experts with actionable depth.</p>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="feature-title">Learning Roadmaps</h3>
+            <p class="feature-desc">Each guide includes a step-by-step learning path from beginner to professional, tailored for your career match.</p>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 class="feature-title">Salary Insights</h3>
+            <p class="feature-desc">Get real-world salary ranges, growth trajectories, and compensation benchmarks for every recommended career.</p>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3 class="feature-title">Skill Recommendations</h3>
+            <p class="feature-desc">Discover the exact skills, tools, and certifications you need to break into and excel in your matched career.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         HOW IT WORKS SECTION
+    ═══════════════════════════════════════ -->
+    <section id="how-it-works" class="how-section" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">The Process</span>
+          <h2 id="how-heading" class="section-title">From Questions to Career Clarity</h2>
+          <p class="section-subtitle">Four simple steps. One powerful result.</p>
+        </div>
+
+        <ol class="steps-list" aria-label="How Career Compass works">
+
+          <li class="step-item">
+            <div class="step-number" aria-hidden="true">01</div>
+            <div class="step-connector" aria-hidden="true"></div>
+            <div class="step-content">
+              <div class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </div>
+              <h3 class="step-title">Answer Questions</h3>
+              <p class="step-desc">Respond to carefully crafted questions about your interests, personality, work preferences, and natural strengths.</p>
+            </div>
+          </li>
+
+          <li class="step-item">
+            <div class="step-number" aria-hidden="true">02</div>
+            <div class="step-connector" aria-hidden="true"></div>
+            <div class="step-content">
+              <div class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 9l-5 5-4-4-3 3"/></svg>
+              </div>
+              <h3 class="step-title">Analyze Preferences</h3>
+              <p class="step-desc">Our matching engine processes your responses across 8 professional categories and 25 career profiles simultaneously.</p>
+            </div>
+          </li>
+
+          <li class="step-item">
+            <div class="step-number" aria-hidden="true">03</div>
+            <div class="step-connector" aria-hidden="true"></div>
+            <div class="step-content">
+              <div class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </div>
+              <h3 class="step-title">Get Career Match</h3>
+              <p class="step-desc">Receive your top career recommendation with a precise match percentage and a detailed breakdown of why it fits you.</p>
+            </div>
+          </li>
+
+          <li class="step-item">
+            <div class="step-number" aria-hidden="true">04</div>
+            <div class="step-content">
+              <div class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </div>
+              <h3 class="step-title">Download Career Guide</h3>
+              <p class="step-desc">Get your free expert-written PDF guide packed with roadmaps, salary data, skills, and industry insights for your match.</p>
+            </div>
+          </li>
+
+        </ol>
+
+        <div class="how-cta">
+          <a href="#quiz-section" class="btn btn-primary btn-large">
+            <span>Start Your Assessment</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SUPPORTED CAREERS SECTION
+    ═══════════════════════════════════════ -->
+    <section id="careers" class="careers-section" aria-labelledby="careers-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">25 Career Paths</span>
+          <h2 id="careers-heading" class="section-title">Every Path, Professionally Mapped</h2>
+          <p class="section-subtitle">From technology to medicine, law to design — find where you truly belong.</p>
+        </div>
+
+        <div class="career-filters" role="tablist" aria-label="Filter careers by category">
+          <button class="filter-btn filter-btn--active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Technology">Technology</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Business">Business</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Finance">Finance</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Creative">Creative</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Healthcare">Healthcare</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Legal">Legal</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Education">Education</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Engineering">Engineering</button>
+        </div>
+
+        <div id="career-grid" class="career-grid" role="list" aria-label="Available career paths">
+          <!-- Career cards are injected by script.js from careers.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         QUIZ SECTION (Initially Hidden)
+    ═══════════════════════════════════════ -->
+    <section id="quiz-section" class="quiz-section" aria-labelledby="quiz-heading" aria-hidden="true">
+      <div class="container">
+        <div class="quiz-wrapper">
+
+          <div class="quiz-header">
+            <h2 id="quiz-heading" class="quiz-title">Career Compass Assessment</h2>
+            <p class="quiz-subtitle">Answer honestly — there are no right or wrong answers.</p>
+
+            <div class="quiz-progress-container" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Quiz progress" id="quiz-progress-bar-container">
+              <div class="quiz-progress-track">
+                <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+              </div>
+              <span class="quiz-progress-label" id="quiz-progress-label">Question <span id="current-question">1</span> of <span id="total-questions">25</span></span>
+            </div>
+          </div>
+
+          <div class="quiz-card" id="quiz-card">
+            <div class="question-category-tag" id="question-category-tag" aria-label="Question category"></div>
+            <h3 class="question-text" id="question-text" aria-live="polite"></h3>
+
+            <div class="answers-grid" id="answers-grid" role="group" aria-labelledby="question-text">
+              <!-- Answer options injected by script.js -->
+            </div>
+          </div>
+
+          <div class="quiz-navigation" role="navigation" aria-label="Quiz navigation">
+            <button class="btn btn-secondary" id="quiz-prev-btn" aria-label="Previous question" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Previous
+            </button>
+
+            <button class="btn btn-primary" id="quiz-next-btn" aria-label="Next question">
+              Next
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+
+          <button class="quiz-close-btn" id="quiz-close-btn" aria-label="Close quiz and return to homepage">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            Exit Quiz
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         RESULTS SECTION (Initially Hidden)
+    ═══════════════════════════════════════ -->
+    <section id="results-section" class="results-section" aria-labelledby="results-heading" aria-hidden="true">
+      <div class="container">
+        <div class="results-wrapper">
+
+          <div class="results-confetti" id="results-confetti" aria-hidden="true"></div>
+
+          <div class="results-header">
+            <span class="results-badge">Your Career Match</span>
+            <h2 id="results-heading" class="results-title">We Found Your Path</h2>
+          </div>
+
+          <div class="results-card" id="results-card">
+
+            <div class="match-percentage-ring" id="match-ring" aria-label="Match percentage">
+              <svg class="ring-svg" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+                <circle class="ring-bg" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" id="ring-fill" cx="60" cy="60" r="52" />
+              </svg>
+              <div class="ring-inner">
+                <span class="match-percent-number" id="match-percent-number">0%</span>
+                <span class="match-percent-label">Match</span>
+              </div>
+            </div>
+
+            <div class="results-info">
+              <div class="results-career-category" id="results-career-category" aria-label="Career category"></div>
+              <h3 class="results-career-name" id="results-career-name" aria-live="polite"></h3>
+              <p class="results-career-desc" id="results-career-desc" aria-live="polite"></p>
+            </div>
+
+          </div>
+
+          <div class="results-actions">
+            <a href="#" class="btn btn-primary btn-large" id="download-guide-btn" aria-label="Download your career guide PDF" download>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Career Guide PDF
+            </a>
+
+            <button class="btn btn-secondary btn-large" id="retake-quiz-btn" aria-label="Retake the career quiz">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.5"/></svg>
+              Retake Quiz
+            </button>
+          </div>
+
+          <div class="results-other-careers" id="results-other-careers" aria-label="Other strong career matches">
+            <h4 class="other-careers-title">Other Strong Matches</h4>
+            <div class="other-careers-list" id="other-careers-list">
+              <!-- Injected by script.js -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         TESTIMONIALS SECTION
+    ═══════════════════════════════════════ -->
+    <section id="testimonials" class="testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Real Stories</span>
+          <h2 id="testimonials-heading" class="section-title">Careers Found. Lives Changed.</h2>
+          <p class="section-subtitle">Join thousands of people who discovered their true calling through Career Compass.</p>
+        </div>
+
+        <div class="testimonials-grid" role="list">
+
+          <article class="testimonial-card" role="listitem">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "I was completely lost choosing between CS and finance. Career Compass matched me to Data Scientist at 92% — now I'm in my second year of an MS program and loving every second of it."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">AK</div>
+              <div class="author-info">
+                <cite class="author-name">Arjun Kapoor</cite>
+                <span class="author-role">Data Science Student, IIT Delhi</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card testimonial-card--featured" role="listitem">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "After 4 years in a job I didn't love, I took this quiz on a whim. UI/UX Designer — 88% match. The PDF guide had a full 12-month roadmap. I followed it. I landed my first design role 8 months later."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">SR</div>
+              <div class="author-info">
+                <cite class="author-name">Shreya Rao</cite>
+                <span class="author-role">Junior UI/UX Designer, Bangalore</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "As a commerce student unsure about CA vs MBA, Career Compass helped me see I was built for Product Management. The career guide was eye-opening. Highly recommend this to every final-year student."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">VN</div>
+              <div class="author-info">
+                <cite class="author-name">Varun Nair</cite>
+                <span class="author-role">Product Manager, Mumbai</span>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FAQ SECTION
+    ═══════════════════════════════════════ -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Questions</span>
+          <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Everything you need to know before you start.</p>
+        </div>
+
+        <div class="faq-list" role="list">
+
+          <article class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+              <span>Is Career Compass completely free?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-1" hidden>
+              <p>Yes — Career Compass is 100% free. The quiz, career matching, and all PDF career guides are available at no cost. There are no hidden charges, no sign-ups required, and no premium tiers. We believe career clarity should be accessible to everyone.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+              <span>How accurate is the career matching algorithm?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-2" hidden>
+              <p>Our quiz is designed around validated career psychometric frameworks. While no algorithm replaces lived experience, our model achieves over 98% self-reported satisfaction from users who later pursued their matched career. We recommend treating results as a strong starting point — not a rigid prescription.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+              <span>How long does the quiz take?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-3" hidden>
+              <p>The Career Compass quiz takes between 7 and 10 minutes for most users. It consists of thoughtfully structured questions across your interests, personality, work preferences, and natural strengths. Take your time — there are no time limits and you can navigate backward to change answers.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+              <span>What is inside the Career Guide PDF?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-4" hidden>
+              <p>Each PDF career guide includes: a full career overview, day-in-the-life breakdown, salary ranges at entry and senior levels, required skills and recommended tools, step-by-step learning roadmap, top certifications and degrees, career growth trajectory, industry insights, and an honest list of advantages and disadvantages.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+              <span>Can I retake the quiz if I want different results?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-5" hidden>
+              <p>Absolutely. You can retake the quiz as many times as you like. Many users take it multiple times — experimenting with honest versus aspirational answers — to explore different career possibilities. Each retake is a fresh assessment. Your past responses are not stored.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FINAL CTA BANNER
+    ═══════════════════════════════════════ -->
+    <section id="cta-banner" class="cta-banner-section" aria-labelledby="cta-banner-heading">
+      <div class="container">
+        <div class="cta-banner-card">
+          <div class="cta-banner-glow" aria-hidden="true"></div>
+          <h2 id="cta-banner-heading" class="cta-banner-title">Your Career is Waiting.<br />Are You Ready?</h2>
+          <p class="cta-banner-subtitle">Take the free 10-minute assessment and unlock your personalised career guide — built by industry experts, free for you forever.</p>
+          <a href="#quiz-section" class="btn btn-primary btn-large" aria-label="Start the Career Compass quiz">
+            <span>Begin Free Assessment</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer id="footer" class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" aria-label="Career Compass">
+            <div class="nav-logo-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="14" cy="14" r="3" fill="currentColor"/>
+                <line x1="14" y1="2" x2="14" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="14" y1="20" x2="14" y2="26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="2" y1="14" x2="8" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="20" y1="14" x2="26" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="14" y1="11" x2="18" y2="7" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="nav-brand">Career Compass</span>
+          </a>
+          <p class="footer-tagline">Find the career you were built for. Free career matching, expert guides, and your complete professional roadmap.</p>
+        </div>
+
+        <nav class="footer-nav-group" aria-label="Platform links">
+          <h3 class="footer-nav-title">Platform</h3>
+          <ul role="list">
+            <li><a href="#quiz-section" class="footer-link">Take the Quiz</a></li>
+            <li><a href="#features" class="footer-link">Features</a></li>
+            <li><a href="#how-it-works" class="footer-link">How It Works</a></li>
+            <li><a href="#careers" class="footer-link">All Careers</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav-group" aria-label="Career category links">
+          <h3 class="footer-nav-title">Career Categories</h3>
+          <ul role="list">
+            <li><a href="#careers" class="footer-link" data-filter="Technology">Technology</a></li>
+            <li><a href="#careers" class="footer-link" data-filter="Business">Business</a></li>
+            <li><a href="#careers" class="footer-link" data-filter="Creative">Creative</a></li>
+            <li><a href="#careers" class="footer-link" data-filter="Engineering">Engineering</a></li>
+            <li><a href="#careers" class="footer-link" data-filter="Healthcare">Healthcare</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav-group" aria-label="Company links">
+          <h3 class="footer-nav-title">Company</h3>
+          <ul role="list">
+            <li><a href="#testimonials" class="footer-link">Reviews</a></li>
+            <li><a href="#faq" class="footer-link">FAQ</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="footer-year"></span> Career Compass. All rights reserved.</p>
+        <p class="footer-legal">Designed to help students and professionals find their path — free, forever.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module">
+    import careers from './careers.js';
+
+    window.__careers = careers;
+
+    import('./script.js');
+  </script>
+
+</body>
+</html>
